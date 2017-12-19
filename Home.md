@@ -8,6 +8,8 @@ Bywa tak, że zapis nie zostaje ukończony po skończeniu pracy komendy dd.
 
 połączenie z buildrootem przez ssh:
 zmiana w pliku /etc/ssh/sshd_config:
+
 #PermitRootLogin prohibit-password
 PermitRootLogin yes
+
 https://raspberrypi.stackexchange.com/questions/41568/how-to-connect-and-use-ssh-without-a-screen-using-buildroot
