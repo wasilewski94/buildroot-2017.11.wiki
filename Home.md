@@ -13,3 +13,8 @@ zmiana w pliku /etc/ssh/sshd_config:
 PermitRootLogin yes
 
 https://raspberrypi.stackexchange.com/questions/41568/how-to-connect-and-use-ssh-without-a-screen-using-buildroot
+
+Konfiguracja jądra z zapamiętaniem starej wersji:
+`make linux-update-config`
+
+ 
