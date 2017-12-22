@@ -16,5 +16,7 @@ https://raspberrypi.stackexchange.com/questions/41568/how-to-connect-and-use-ssh
 
 Konfiguracja jądra z zapamiętaniem starej wersji:
 `make linux-update-config`
-
  
+
+informacje o urządzeniach w systemie (device tree):
+`/sys/firmware/devicetree/base/soc`
