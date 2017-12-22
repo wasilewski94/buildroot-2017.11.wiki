@@ -14,6 +14,9 @@ PermitRootLogin yes
 
 https://raspberrypi.stackexchange.com/questions/41568/how-to-connect-and-use-ssh-without-a-screen-using-buildroot
 
+kompilacja overlaya w buildroot'cie
+/home/krzysztof/buildroot-2017.11/output/host/bin/dtc -@ -I dts -O dtb  dt_kw_adc.dts > dt_kw_adc.dto 
+
 Konfiguracja jądra z zapamiętaniem starej wersji:
 `make linux-update-config`
  
