@@ -23,3 +23,8 @@ Konfiguracja jądra z zapamiętaniem starej wersji:
 
 informacje o urządzeniach w systemie (device tree):
 `/sys/firmware/devicetree/base/soc`
+
+aby dt overlay był kompilowany razem z jądrem i dodany do katalogu /boot/overlays:
+
+http://www.jumpnowtek.com/rpi/Compiling-Raspberry-Pi-Overlays-with-Buildroot.html
+ 
