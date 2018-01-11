@@ -28,3 +28,6 @@ aby dt overlay był kompilowany razem z jądrem i dodany do katalogu /boot/overl
 
 http://www.jumpnowtek.com/rpi/Compiling-Raspberry-Pi-Overlays-with-Buildroot.html
  
+Eclipse Buildroot Pugin:
+https://github.com/mbats/eclipse-buildroot-bundle/wiki/Tutorial-:-How-to-debug-a-remote-application-%3F
+ 
